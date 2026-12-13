@@ -1,24 +1,25 @@
 #!/usr/bin/env python3
-"""Taste of Home one-liner, version 4.
+"""Taste of Home one-liner, version 5 (final).
 
 Writes exactly one home-cooking line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 4 is the relative's rule with her own words attached:
-Aunt Rosa's meatballs start with breadcrumbs soaked in milk,
-mixed with a fork and never warm hands, because she swore warm
-palms make them nervous and tight. Tender is the whole point.
+The final pick: Mom's beef stew, where the beef is seared until
+the pan looks ruined and two sliced onions melt in the brown
+bits she called gravy with a memory. Appetite first, her words
+second, and a trick anyone can do tonight with one heavy pan.
 
-The milk-soaked crumb is a panade, the oldest tenderness trick
-in the home kitchen: starch holds the juices, a fork keeps the
-mix loose, and ten minutes is the exact, countable patience
-the recipe asks for. Her diagnosis gives the mechanism a face.
+Searing past the point of politeness is the irreversible small
+act: the fond that looks like a ruined pan is the flavour, and
+the onions are the solvent that lifts it into gravy. Nothing
+here is a stock phrase; the memory is in the brown bits, where
+any home cook who has scraped a pan already knows it lives.
 """
 
 import os
 import sys
 
-ENTRY = 'Aunt Rosa\'s meatballs: soak breadcrumbs in milk 10 minutes and mix with a fork, never hands—she swore warm palms make them "nervous and tight."'
+ENTRY = 'Mom\'s beef stew: sear the beef until the pan looks ruined, then melt two sliced onions in those brown bits—she called it "gravy with a memory."'
 
 STOCK_PHRASES = (
     "secret ingredient is love",
