@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-"""Taste of Home one-liner, version 2.
+"""Taste of Home one-liner, version 3.
 
 Writes exactly one home-cooking line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 2 names the failure mode: Grandma's gravy, where flour
-whisked into cold stock before it meets the hot drippings is
-the whole trick, and skipping it earns her verdict, a serving
-of lumpy weather. The relative's own words carry the humour.
+Version 3 settles the account in folds: Auntie's dumplings get
+exactly seven pleats, she counts yours out loud, and the eight-
+fold failures are fed to the dog as practice. The numbers do
+the arithmetic and the auntie does the judging, in the kitchen.
 
-Cold stock first is the real slurry rule every home cook learns
-the hard way: flour gelatinises on contact with hot fat, so the
-order of operations is the difference between silk and weather.
-The appetite cue is the drippings themselves, already in the pan.
+Seven pleats is a real sealing standard, not decoration: enough
+folds to close the wrapper without tearing it, few enough that
+the edge stays tender. The dog receiving the rejects is the
+household quality system every dumpling family recognises.
 """
 
 import os
 import sys
 
-ENTRY = 'Grandma\'s gravy: whisk flour into cold stock before it meets hot drippings; skip it and you serve what she called "lumpy weather."'
+ENTRY = 'Auntie\'s dumplings: pleat 7 folds, no more; she counted yours out loud and fed the 8-fold ones to the dog as "practice dumplings."'
 
 STOCK_PHRASES = (
     "secret ingredient is love",
