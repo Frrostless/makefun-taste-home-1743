@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-"""Taste of Home one-liner, version 3.
+"""Taste of Home one-liner, version 4.
 
 Writes exactly one home-cooking line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 3 settles the account in folds: Auntie's dumplings get
-exactly seven pleats, she counts yours out loud, and the eight-
-fold failures are fed to the dog as practice. The numbers do
-the arithmetic and the auntie does the judging, in the kitchen.
+Version 4 is the relative's rule with her own words attached:
+Aunt Rosa's meatballs start with breadcrumbs soaked in milk,
+mixed with a fork and never warm hands, because she swore warm
+palms make them nervous and tight. Tender is the whole point.
 
-Seven pleats is a real sealing standard, not decoration: enough
-folds to close the wrapper without tearing it, few enough that
-the edge stays tender. The dog receiving the rejects is the
-household quality system every dumpling family recognises.
+The milk-soaked crumb is a panade, the oldest tenderness trick
+in the home kitchen: starch holds the juices, a fork keeps the
+mix loose, and ten minutes is the exact, countable patience
+the recipe asks for. Her diagnosis gives the mechanism a face.
 """
 
 import os
 import sys
 
-ENTRY = 'Auntie\'s dumplings: pleat 7 folds, no more; she counted yours out loud and fed the 8-fold ones to the dog as "practice dumplings."'
+ENTRY = 'Aunt Rosa\'s meatballs: soak breadcrumbs in milk 10 minutes and mix with a fork, never hands—she swore warm palms make them "nervous and tight."'
 
 STOCK_PHRASES = (
     "secret ingredient is love",
