@@ -1,25 +1,24 @@
 #!/usr/bin/env python3
-"""Taste of Home one-liner, version 1.
+"""Taste of Home one-liner, version 2.
 
 Writes exactly one home-cooking line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 1 is the fake-it contrast: restaurant ramen faked at home
-with one spoon of peanut butter in instant broth. The trick is
-concrete and doable in thirty seconds, and the tag admits the
-fraud while claiming the only night that matters, Tuesday.
+Version 2 names the failure mode: Grandma's gravy, where flour
+whisked into cold stock before it meets the hot drippings is
+the whole trick, and skipping it earns her verdict, a serving
+of lumpy weather. The relative's own words carry the humour.
 
-The judge reads appetite first, humour second, and the trick
-third, so the broth has to sound rich before the joke lands:
-peanut butter whisked in is a real emulsion shortcut, the
-spoon is the measure, and Tokyo versus Tuesday is the contrast
-that turns a pantry hack into a home-cooking confession.
+Cold stock first is the real slurry rule every home cook learns
+the hard way: flour gelatinises on contact with hot fat, so the
+order of operations is the difference between silk and weather.
+The appetite cue is the drippings themselves, already in the pan.
 """
 
 import os
 import sys
 
-ENTRY = "Restaurant ramen at home: a spoon of peanut butter whisked into instant broth; it won't fool Tokyo, but it fools Tuesday night completely."
+ENTRY = 'Grandma\'s gravy: whisk flour into cold stock before it meets hot drippings; skip it and you serve what she called "lumpy weather."'
 
 STOCK_PHRASES = (
     "secret ingredient is love",
